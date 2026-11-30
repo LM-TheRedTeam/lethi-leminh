@@ -1,0 +1,1 @@
+window.ALBUM_PHOTOS = ["album/01_MIE_9562.JPG", "album/02_MIE_9577.JPG", "album/03_MIE_9577.JPG", "album/04_MIE_9577.JPG", "album/05_MIE_9577.JPG", "album/06_MIE_9630.JPG", "album/07_MIE_9562.JPG"];
