@@ -24,7 +24,7 @@ window.WEDDING = {
   },
   autoScroll: true,
   scrollSpeed: 95,
-  scrollDelay: 3000,
+  scrollDelay: 1000,
   albumAutoplay: 5500,
   siteUrl: "https://lm-theredteam.github.io/lethi-leminh/",
   address: "Tư gia, Ấp 3, Thạnh An, Thạnh Hóa, Tây Ninh",
