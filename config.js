@@ -23,7 +23,7 @@ window.WEDDING = {
     "gd-chi-phuong": "Gia đình chị Phương❤️",
   },
   autoScroll: true,
-  scrollSpeed: 95,
+  scrollSpeed: 115,
   scrollDelay: 1000,
   albumAutoplay: 5500,
   siteUrl: "https://lm-theredteam.github.io/lethi-leminh/",
