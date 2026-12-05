@@ -8,7 +8,7 @@ window.WEDDING = {
   guestbookEndpoint: "https://script.google.com/macros/s/AKfycbwZuBh4zuIS2Ddd0RXANc4_lIlUF-Udv97CqEvbNK4sS06-WKFwJj8bm1q_T7qg3LCR2w/exec",
   guestbookDemo: false,
   guestAliases: {
-    "man-khang": "Bạn Mẫn❤️anh Khang",
+    "man-khang": "Chị Mẫn❤️Anh Khang",
     "vc-chi-ngan": "Vợ chồng chị Ngân ❤️",
     "vc-ban-ngan": "Vợ chồng bạn Ngân ❤️",
     "gd-hieu-ngan": "Gia đình bạn Hiếu Ngân",
